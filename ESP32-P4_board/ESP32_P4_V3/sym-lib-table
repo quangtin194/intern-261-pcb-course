@@ -1,0 +1,7 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Espressif")(type "KiCad")(uri "${KIPRJMOD}/libs/symbols/Espressif.kicad_sym")(options "")(descr "Espressif kicad-libraries (CC-BY-SA 4.0 + exception)"))
+  (lib (name "W25Q64FVSSIG")(type "KiCad")(uri "${KIPRJMOD}/libs/symbols/W25Q64FVSSIG.kicad_sym")(options "")(descr "Winbond W25Q64FVSSIG (Ultra Librarian)"))
+  (lib (name "2026-10-31_15-51-59")(type "KiCad")(uri "${KIPRJMOD}/libs/symbols/IP101GRI.kicad_sym")(options "")(descr "IC Plus IP101GRI (Ultra Librarian)"))
+  (lib (name "2026-11-01_03-42-49")(type "KiCad")(uri "${KIPRJMOD}/libs/symbols/TPS2051CDBVR.kicad_sym")(options "")(descr "TI TPS2051CDBVR (Ultra Librarian)"))
+)
